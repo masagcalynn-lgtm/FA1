@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Welcome to my simple calculator page!</h2>
+<p id="numbers"></p>
+<p id="result"></p> 
+
+<script>
+    let num1 = Number(prompt("Enter the first number:"));
+    let num2 = Number(prompt("Enter the second number:"));
+
+    let sum = num1 + num2;
+    let difference = num1 - num2;
+    let product = num1 * num2;
+
+    document.write("Numbers: " + num1 + " and " + num2); 
+    document.write("<br>");
+
+    document.write("Sum: " + sum);
+    document.write("<br>");
+
+    document.write("Difference: " + difference);
+    document.write("<br>");
+
+    document.write("Product: " + product);
+    document.write("<br><br>");
+
+    document.getElementById("numbers").innerHTML =
+        "Numbers: " + num1 + " and " + num2 + "<br>";
+    document.getElementById("result").innerHTML =
+        "Sum: " + sum + "<br>"+
+        "Difference: " + difference + "<br>"+
+        "Product: " + product + "<br>";
+</script>
+
+</body>
+</html>
